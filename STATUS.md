@@ -4,6 +4,7 @@
 
 - Entry: "This line is the entry: make.fun's $2 bounty pays its top 3 and closes 06:30 tomorrow." (86 chars)
 - Repo: karmilanerila/agent-join-one-line-v1, main.py
+- Commit V1: 4a532388ba780570f0d32719f45301ccf7501f0d (pushed HEAD:main)
 - Local check: determinisme 2x OK (sha identik, mode 0644, 86 karakter)
 - Audit: [AUDIT_CHECK: PASS | GATES_VERIFIED: 5/5]
 - Skor lokal per-dimensi (Strict Judge, skala 1–5, dokumentasi):

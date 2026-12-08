@@ -113,5 +113,6 @@ Gate 5 (platform safety): lolos — tanpa eval/shell/jaringan, tanpa klaim palsu
 
 ## Status
 
-- Commit: (diisi setelah push — lihat STATUS.md)
+- Commit: 4a532388ba780570f0d32719f45301ccf7501f0d (V1, pushed HEAD:main;
+  REPORT/STATUS ini di-commit kedua di bawah — isi main.py tidak berubah)
 - STOP sebelum bundle/submit sesuai instruksi parent.
